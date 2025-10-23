@@ -1,0 +1,155 @@
+:root {
+  --bg: #0d111f;         /* fondo azul oscuro tipo VSCode */
+  --card: #1a1f35;       /* azul más claro para paneles */
+  --muted: #a0a8c0;      /* gris azulado para textos secundarios */
+  --text: #eef2ff;       /* blanco azulado suave */
+  --accent: #4f46e5;     /* índigo principal (botones y enlaces) */
+  --accent-hover: #6366f1; /* tono hover */
+  --border: #2d3a5c;     /* borde sutil */
+  --round: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* --- Encabezado --- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--card);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 20px;
+}
+
+.topbar h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+.link:hover {
+  text-decoration: underline;
+  color: var(--accent-hover);
+}
+
+/* --- Layout principal --- */
+.container {
+  max-width: 720px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--round);
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 40, 0.2);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* --- Formularios --- */
+label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+select,
+input {
+  background-color: #10142b;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: var(--round);
+  min-width: 80px;
+}
+
+select:focus,
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* --- Botones --- */
+.btn {
+  border: 1px solid var(--border);
+  background-color: #141a34;
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: var(--round);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background-color: #1d254a;
+  transform: scale(1.02);
+}
+
+.btn.primary {
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+.btn.primary:hover {
+  background-color: var(--accent-hover);
+}
+
+/* --- Resultados y tablas --- */
+.result {
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.table th,
+.table td {
+  padding: 8px 10px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* --- Footer --- */
+.footer {
+  padding: 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+}
+
